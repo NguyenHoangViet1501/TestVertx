@@ -1,0 +1,8 @@
+{
+  "http.port": 8080,
+  "db.url": "jdbc:mysql://localhost:3306/ecom?useSSL=false&serverTimezone=Asia/Ho_Chi_Minh&createDatabaseIfNotExist=true",
+  "db.driver_class": "com.mysql.cj.jdbc.Driver",
+  "db.user": "root",
+  "db.password": "root",
+  "db.max_pool_size": 10
+}
